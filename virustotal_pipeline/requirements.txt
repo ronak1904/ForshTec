@@ -1,0 +1,22 @@
+# Django dependencies
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+
+
+# Cache
+redis==5.0.1
+django-redis==5.4.0
+
+# VirusTotal API
+#vt-py==1.2.0
+
+# HTTP client
+httpx==0.25.2
+requests==2.31.0
+
+# Development
+pytest==7.4.3
+pytest-django==4.7.0
+black==23.11.0
+flake8==6.1.0
