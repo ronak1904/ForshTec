@@ -140,7 +140,7 @@ CACHES = {
 }
 
 # VirusTotal API settings
-VIRUSTOTAL_API_KEY = 'd9abd71807e98d2ae9cef7d5a85b84eb34e5230b53eeec69439199130844c3d4'  
+VIRUSTOTAL_API_KEY = ''  
 VIRUSTOTAL_BASE_URL = 'https://www.virustotal.com/api/v3'
 VIRUSTOTAL_RATE_LIMIT = 4  # requests per minute
 
